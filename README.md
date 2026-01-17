@@ -1,4 +1,4 @@
-# My ML Project
+# Machine Learning Image Processing
 
 ## Project Structure
 - `data/`: Dataset storage
