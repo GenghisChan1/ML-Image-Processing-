@@ -1,0 +1,28 @@
+# Data files
+data/raw/*
+data/processed/*
+*.csv
+*.h5
+*.pkl
+*.pickle
+
+# Model files
+models/*.h5
+models/*.pkl
+*.pth
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# OS
+.DS_Store
